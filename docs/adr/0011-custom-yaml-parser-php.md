@@ -1,4 +1,4 @@
-# 11. Custom YAML Parser for PHP
+# ADR 0011: Custom YAML Parser for PHP
 
 Date: 2026-03-05
 

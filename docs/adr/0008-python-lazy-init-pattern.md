@@ -1,4 +1,4 @@
-# 8. Python Lazy Init Pattern
+# ADR 0008: Python Lazy Init Pattern
 
 Date: 2026-03-05
 

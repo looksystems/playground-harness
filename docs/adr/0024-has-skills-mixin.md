@@ -1,4 +1,4 @@
-# 24. HasSkills Mixin
+# ADR 0024: HasSkills Mixin
 
 Date: 2026-03-06
 

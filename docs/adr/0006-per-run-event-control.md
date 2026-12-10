@@ -1,6 +1,10 @@
-# 6. Per-Run Event Control
+# ADR 0006: Per-Run Event Control
 
-**Status:** Accepted
+Date: 2026-03-05
+
+## Status
+
+Accepted
 
 ## Context
 

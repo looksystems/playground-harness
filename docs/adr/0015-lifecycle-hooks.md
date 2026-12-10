@@ -1,4 +1,4 @@
-# 15. Lifecycle Hooks
+# ADR 0015: Lifecycle Hooks
 
 Date: 2026-03-05
 

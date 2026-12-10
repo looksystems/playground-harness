@@ -1,4 +1,4 @@
-# 7. Language-Idiomatic Implementations
+# ADR 0007: Language-Idiomatic Implementations
 
 Date: 2026-03-05 (revised 2026-04-28 to add Go and the LLM-provider consequences)
 

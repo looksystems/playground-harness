@@ -1,5 +1,7 @@
 # ADR 0032: File Tools
 
+Date: 2026-04-28
+
 ## Status
 
 Accepted

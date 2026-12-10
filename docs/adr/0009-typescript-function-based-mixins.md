@@ -1,4 +1,4 @@
-# 9. TypeScript Function-Based Mixins
+# ADR 0009: TypeScript Function-Based Mixins
 
 Date: 2026-03-05
 

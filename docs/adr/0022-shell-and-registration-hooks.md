@@ -1,4 +1,4 @@
-# 22. Shell, Registration, and CWD Hooks
+# ADR 0022: Shell, Registration, and CWD Hooks
 
 Date: 2026-03-06
 

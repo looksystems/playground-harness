@@ -1,6 +1,10 @@
-# 1. Mixin/Trait-Based Composition
+# ADR 0001: Mixin/Trait-Based Composition
 
-**Status:** Accepted
+Date: 2026-03-05
+
+## Status
+
+Accepted
 
 ## Context
 

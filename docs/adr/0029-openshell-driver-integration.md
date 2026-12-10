@@ -1,5 +1,7 @@
 # ADR 0029: OpenShell Driver Integration
 
+Date: 2026-03-17
+
 ## Status
 
 Revised — added native gRPC transport alongside SSH (2026-03-17)

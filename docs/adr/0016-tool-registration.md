@@ -1,4 +1,4 @@
-# 16. Tool Registration and Schema Generation
+# ADR 0016: Tool Registration and Schema Generation
 
 Date: 2026-03-05
 

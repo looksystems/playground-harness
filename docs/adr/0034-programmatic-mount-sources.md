@@ -1,5 +1,7 @@
 # ADR 0034: Programmatic Mount Sources
 
+Date: 2026-05-31
+
 ## Status
 
 Accepted

@@ -1,4 +1,4 @@
-# 20. Shell Expansion Safety Limits
+# ADR 0020: Shell Expansion Safety Limits
 
 Date: 2026-03-06
 

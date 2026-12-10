@@ -1,5 +1,7 @@
 # ADR 0026: Shell and Filesystem Driver Contracts
 
+Date: 2026-03-06
+
 ## Status
 
 Accepted

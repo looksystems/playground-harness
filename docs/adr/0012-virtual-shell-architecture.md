@@ -1,4 +1,4 @@
-# 12. Virtual Shell Architecture
+# ADR 0012: Virtual Shell Architecture
 
 Date: 2026-03-05
 

@@ -1,4 +1,4 @@
-# 28. Shell Redirect and Pipeline Completeness
+# ADR 0028: Shell Redirect and Pipeline Completeness
 
 Date: 2026-03-13
 

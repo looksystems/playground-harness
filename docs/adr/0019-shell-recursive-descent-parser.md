@@ -1,4 +1,4 @@
-# 19. Recursive-Descent Parser for Virtual Shell
+# ADR 0019: Recursive-Descent Parser for Virtual Shell
 
 Date: 2026-03-06
 

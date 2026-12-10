@@ -1,6 +1,10 @@
-# 25. Fluent Builder and Symmetric Mixin APIs
+# ADR 0025: Fluent Builder and Symmetric Mixin APIs
 
-**Status:** Accepted
+Date: 2026-03-06
+
+## Status
+
+Accepted
 
 ## Context
 

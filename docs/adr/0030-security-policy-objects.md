@@ -1,5 +1,7 @@
 # ADR 0030: Security Policy Objects
 
+Date: 2026-03-17
+
 ## Status
 
 Accepted

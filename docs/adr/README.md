@@ -10,6 +10,7 @@ This directory contains Architecture Decision Records (ADRs) for the Agent Harne
 |-----|----------|
 | [0001](0001-mixin-trait-composition.md) | Mixin/Trait-Based Composition |
 | [0007](0007-language-idiomatic-implementations.md) | Language-Idiomatic Implementations |
+| [0030](0030-security-policy-objects.md) | Security Policy Objects |
 | [0033](0033-llm-provider-abstraction.md) | LLM Provider Abstraction Strategy |
 
 ### Mixins
@@ -31,6 +32,7 @@ This directory contains Architecture Decision Records (ADRs) for the Agent Harne
 | [0025](0025-fluent-builder-symmetric-apis.md) | Fluent Builder and Symmetric Mixin APIs |
 | [0026](0026-shell-driver-contracts.md) | Shell and Filesystem Driver Contracts |
 | [0027](0027-bashkit-driver-integration.md) | Bashkit Driver Integration |
+| [0029](0029-openshell-driver-integration.md) | OpenShell Driver Integration |
 | [0028](0028-shell-redirect-pipeline-completeness.md) | Shell Redirect and Pipeline Completeness |
 | [0032](0032-file-tools.md) | File Tools (Read, Write, Edit, Glob, Grep) |
 | [0034](0034-programmatic-mount-sources.md) | Programmatic Mount Sources |
@@ -53,4 +55,11 @@ This directory contains Architecture Decision Records (ADRs) for the Agent Harne
 | [0009](0009-typescript-function-based-mixins.md) | TypeScript Function-Based Mixins |
 | [0010](0010-php-generator-streaming.md) | PHP Generator Streaming |
 | [0011](0011-custom-yaml-parser-php.md) | Custom YAML Parser for PHP |
+| [0031](0031-go-struct-embedding-composition.md) | Go Struct Embedding and Agent Composition |
 
+### Superseded
+
+| ADR | Decision | Superseded by |
+|-----|----------|---------------|
+| [0017](0017-skill-system-as-example-pattern.md) | Skill System as Example Pattern | [0024](0024-has-skills-mixin.md) |
+| [0023](0023-has-commands-mixin.md) | HasCommands Mixin | [0024](0024-has-skills-mixin.md) |

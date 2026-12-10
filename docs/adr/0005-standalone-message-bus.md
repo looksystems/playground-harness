@@ -1,6 +1,10 @@
-# 5. Standalone Message Bus
+# ADR 0005: Standalone Message Bus
 
-**Status:** Accepted
+Date: 2026-03-05
+
+## Status
+
+Accepted
 
 ## Context
 

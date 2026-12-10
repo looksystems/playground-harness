@@ -1,4 +1,4 @@
-# 13. Shell Registry as Global Singleton
+# ADR 0013: Shell Registry as Global Singleton
 
 Date: 2026-03-05
 

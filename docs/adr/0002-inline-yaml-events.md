@@ -1,6 +1,10 @@
-# 2. Inline YAML Events
+# ADR 0002: Inline YAML Events
 
-**Status:** Accepted
+Date: 2026-03-05
+
+## Status
+
+Accepted
 
 ## Context
 

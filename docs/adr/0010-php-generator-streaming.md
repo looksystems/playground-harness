@@ -1,4 +1,4 @@
-# 10. PHP Generator Streaming
+# ADR 0010: PHP Generator Streaming
 
 Date: 2026-03-05
 

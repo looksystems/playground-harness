@@ -1,4 +1,4 @@
-# 18. Middleware Pipeline
+# ADR 0018: Middleware Pipeline
 
 Date: 2026-03-05
 

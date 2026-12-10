@@ -1,6 +1,10 @@
 # ADR 0031: Go Struct Embedding and Agent Composition
 
-**Status:** Accepted
+Date: 2026-04-22
+
+## Status
+
+Accepted
 
 ## Context
 

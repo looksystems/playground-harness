@@ -1,4 +1,4 @@
-# 14. Pure Emulation Security Model for Virtual Shell
+# ADR 0014: Pure Emulation Security Model for Virtual Shell
 
 Date: 2026-03-05
 

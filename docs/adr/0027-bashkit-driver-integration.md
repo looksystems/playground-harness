@@ -1,5 +1,7 @@
 # ADR 0027: Bashkit Driver Integration
 
+Date: 2026-03-07
+
 ## Status
 
 Revised — replaced fictional IPC/Native drivers with real implementations (2026-03-09)

@@ -1,6 +1,10 @@
-# 3. Buffered-by-Default Streaming
+# ADR 0003: Buffered-by-Default Streaming
 
-**Status:** Accepted
+Date: 2026-03-05
+
+## Status
+
+Accepted
 
 ## Context
 

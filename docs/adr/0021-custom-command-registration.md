@@ -1,4 +1,4 @@
-# 21. Custom Command Registration for Virtual Shell
+# ADR 0021: Custom Command Registration for Virtual Shell
 
 Date: 2026-03-06
 
