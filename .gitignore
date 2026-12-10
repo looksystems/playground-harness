@@ -10,3 +10,5 @@ vendor/
 uv.lock
 .worktrees/
 build
+
+.understand-anything/
